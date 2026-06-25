@@ -1,0 +1,486 @@
+{
+  "theme": "flat-motion-graphics",
+  "themeConfig": {
+    "backgroundColor": "#0B1A0E",
+    "surfaceColor": "#0B1A0E",
+    "textColor": "#D4E8C2",
+    "accentColor": "#7EC850",
+    "headingFont": "serif",
+    "captionHighlightColor": "#A8D878",
+    "captionBackgroundColor": "rgba(11,26,14,0.75)"
+  },
+  "cuts": [
+    {
+      "id": "opening-title",
+      "type": "hero_title",
+      "source": "",
+      "in_seconds": 0,
+      "out_seconds": 5,
+      "text": "\u68ee\u306e\u7cbe\u795e",
+      "subtitle": "Mori no Seishin \u2014 Spirit of the Forest",
+      "backgroundColor": "#0B1A0E"
+    },
+    {
+      "id": "scene-1-ancient-gate",
+      "type": "anime_scene",
+      "in_seconds": 5,
+      "out_seconds": 18,
+      "images": [
+        "mori/forest1.jpg",
+        "mori/forest2.jpg"
+      ],
+      "animation": "ken-burns",
+      "particles": "firefly",
+      "particleColor": "#C8FF80",
+      "particleCount": 60,
+      "particleIntensity": 0.6,
+      "vignette": true,
+      "lightingFrom": "#0B2A0F",
+      "lightingTo": "#1A3A10",
+      "backgroundColor": "#0B1A0E"
+    },
+    {
+      "id": "scene-2-spirit-awakens",
+      "type": "anime_scene",
+      "in_seconds": 18,
+      "out_seconds": 33,
+      "images": [
+        "mori/forest3.jpg",
+        "mori/forest4.jpg"
+      ],
+      "animation": "drift",
+      "particles": "petal",
+      "particleColor": "#90EE90",
+      "particleCount": 80,
+      "particleIntensity": 0.7,
+      "vignette": true,
+      "lightingFrom": "#0D2010",
+      "lightingTo": "#2D5A1B",
+      "backgroundColor": "#0D1F0F"
+    },
+    {
+      "id": "title-chapter-1",
+      "type": "text_card",
+      "source": "",
+      "in_seconds": 33,
+      "out_seconds": 38,
+      "text": "Chapter I \u2014 The Ancient Gate",
+      "color": "#C8E8A0",
+      "backgroundColor": "#0B1A0E"
+    },
+    {
+      "id": "scene-3-mossy-path",
+      "type": "anime_scene",
+      "in_seconds": 38,
+      "out_seconds": 53,
+      "images": [
+        "mori/forest8.jpg",
+        "mori/forest5.jpg"
+      ],
+      "animation": "pan",
+      "particles": "firefly",
+      "particleColor": "#AAFFAA",
+      "particleCount": 45,
+      "particleIntensity": 0.5,
+      "vignette": true,
+      "lightingFrom": "#071510",
+      "lightingTo": "#1C3518",
+      "backgroundColor": "#081208"
+    },
+    {
+      "id": "scene-4-sunbeam-canopy",
+      "type": "anime_scene",
+      "in_seconds": 53,
+      "out_seconds": 68,
+      "images": [
+        "mori/forest1.jpg",
+        "mori/forest9.jpg"
+      ],
+      "animation": "zoom-in",
+      "particles": "sparkle",
+      "particleColor": "#FFE87C",
+      "particleCount": 70,
+      "particleIntensity": 0.8,
+      "vignette": true,
+      "lightingFrom": "#1A2E10",
+      "lightingTo": "#3A5A20",
+      "backgroundColor": "#101E08"
+    },
+    {
+      "id": "title-chapter-2",
+      "type": "text_card",
+      "source": "",
+      "in_seconds": 68,
+      "out_seconds": 73,
+      "text": "Chapter II \u2014 Roots and Rivers",
+      "color": "#C8E8A0",
+      "backgroundColor": "#0B1A0E"
+    },
+    {
+      "id": "scene-5-river-mist",
+      "type": "anime_scene",
+      "in_seconds": 73,
+      "out_seconds": 88,
+      "images": [
+        "mori/forest7.jpg",
+        "mori/forest10.jpg"
+      ],
+      "animation": "drift",
+      "particles": "mist",
+      "particleColor": "#C0E8FF",
+      "particleCount": 50,
+      "particleIntensity": 0.55,
+      "vignette": true,
+      "lightingFrom": "#0A1820",
+      "lightingTo": "#1A3040",
+      "backgroundColor": "#0A1015"
+    },
+    {
+      "id": "scene-6-ancient-tree",
+      "type": "anime_scene",
+      "in_seconds": 88,
+      "out_seconds": 103,
+      "images": [
+        "mori/forest6.jpg",
+        "mori/forest3.jpg"
+      ],
+      "animation": "ken-burns",
+      "particles": "firefly",
+      "particleColor": "#B0FF80",
+      "particleCount": 65,
+      "particleIntensity": 0.65,
+      "vignette": true,
+      "lightingFrom": "#071A08",
+      "lightingTo": "#1A3A14",
+      "backgroundColor": "#081208"
+    },
+    {
+      "id": "title-chapter-3",
+      "type": "text_card",
+      "source": "",
+      "in_seconds": 103,
+      "out_seconds": 108,
+      "text": "Chapter III \u2014 The Spirit Dances",
+      "color": "#C8E8A0",
+      "backgroundColor": "#0B1A0E"
+    },
+    {
+      "id": "scene-7-spirit-dance",
+      "type": "anime_scene",
+      "in_seconds": 108,
+      "out_seconds": 123,
+      "images": [
+        "mori/forest4.jpg",
+        "mori/forest2.jpg"
+      ],
+      "animation": "pan",
+      "particles": "petal",
+      "particleColor": "#FFFFFF",
+      "particleCount": 90,
+      "particleIntensity": 0.9,
+      "vignette": true,
+      "lightingFrom": "#1A1A2E",
+      "lightingTo": "#2E2E50",
+      "backgroundColor": "#0D0D1A"
+    },
+    {
+      "id": "scene-8-moonlit-grove",
+      "type": "anime_scene",
+      "in_seconds": 123,
+      "out_seconds": 138,
+      "images": [
+        "mori/forest8.jpg",
+        "mori/forest7.jpg"
+      ],
+      "animation": "zoom-out",
+      "particles": "sparkle",
+      "particleColor": "#E8E8FF",
+      "particleCount": 100,
+      "particleIntensity": 0.85,
+      "vignette": true,
+      "lightingFrom": "#080820",
+      "lightingTo": "#181838",
+      "backgroundColor": "#080818"
+    },
+    {
+      "id": "title-chapter-4",
+      "type": "text_card",
+      "source": "",
+      "in_seconds": 138,
+      "out_seconds": 143,
+      "text": "Chapter IV \u2014 Dawn Returns",
+      "color": "#C8E8A0",
+      "backgroundColor": "#0B1A0E"
+    },
+    {
+      "id": "scene-9-dawn-mist",
+      "type": "anime_scene",
+      "in_seconds": 143,
+      "out_seconds": 158,
+      "images": [
+        "mori/forest5.jpg",
+        "mori/forest1.jpg"
+      ],
+      "animation": "drift",
+      "particles": "firefly",
+      "particleColor": "#FFD080",
+      "particleCount": 55,
+      "particleIntensity": 0.6,
+      "vignette": true,
+      "lightingFrom": "#1A1000",
+      "lightingTo": "#3A2800",
+      "backgroundColor": "#100A00"
+    },
+    {
+      "id": "scene-10-golden-light",
+      "type": "anime_scene",
+      "in_seconds": 158,
+      "out_seconds": 173,
+      "images": [
+        "mori/forest9.jpg",
+        "mori/forest6.jpg"
+      ],
+      "animation": "ken-burns",
+      "particles": "sparkle",
+      "particleColor": "#FFE090",
+      "particleCount": 75,
+      "particleIntensity": 0.75,
+      "vignette": true,
+      "lightingFrom": "#201400",
+      "lightingTo": "#503200",
+      "backgroundColor": "#180E00"
+    },
+    {
+      "id": "scene-11-spirit-returns",
+      "type": "anime_scene",
+      "in_seconds": 173,
+      "out_seconds": 188,
+      "images": [
+        "mori/forest2.jpg",
+        "mori/forest3.jpg"
+      ],
+      "animation": "pan",
+      "particles": "petal",
+      "particleColor": "#A0FF80",
+      "particleCount": 85,
+      "particleIntensity": 0.8,
+      "vignette": true,
+      "lightingFrom": "#0B1A0E",
+      "lightingTo": "#1E3A18",
+      "backgroundColor": "#0B1A0E"
+    },
+    {
+      "id": "scene-12-eternal-forest",
+      "type": "anime_scene",
+      "in_seconds": 188,
+      "out_seconds": 203,
+      "images": [
+        "mori/forest4.jpg",
+        "mori/forest5.jpg"
+      ],
+      "animation": "zoom-out",
+      "particles": "firefly",
+      "particleColor": "#C8FF80",
+      "particleCount": 120,
+      "particleIntensity": 1.0,
+      "vignette": true,
+      "lightingFrom": "#071A08",
+      "lightingTo": "#0F2A10",
+      "backgroundColor": "#071208"
+    },
+    {
+      "id": "closing-title",
+      "type": "hero_title",
+      "source": "",
+      "in_seconds": 203,
+      "out_seconds": 210,
+      "text": "\u68ee\u306e\u7cbe\u795e",
+      "subtitle": "The forest remembers. The spirit endures.",
+      "backgroundColor": "#0B1A0E"
+    }
+  ],
+  "overlays": [
+    {
+      "type": "section_title",
+      "in_seconds": 5,
+      "out_seconds": 9,
+      "text": "Ancient Woods",
+      "subtitle": "Where time moves like morning mist",
+      "accentColor": "#7EC850"
+    },
+    {
+      "type": "section_title",
+      "in_seconds": 38,
+      "out_seconds": 42,
+      "text": "The Mossy Path",
+      "subtitle": "Every root a memory",
+      "accentColor": "#7EC850"
+    },
+    {
+      "type": "section_title",
+      "in_seconds": 73,
+      "out_seconds": 77,
+      "text": "River of Light",
+      "subtitle": "Life flows where it must",
+      "accentColor": "#60C8D8"
+    },
+    {
+      "type": "section_title",
+      "in_seconds": 108,
+      "out_seconds": 112,
+      "text": "The Spirit Awakens",
+      "subtitle": "Between shadow and starlight",
+      "accentColor": "#A890F0"
+    },
+    {
+      "type": "section_title",
+      "in_seconds": 143,
+      "out_seconds": 147,
+      "text": "First Light",
+      "subtitle": "The forest breathes again",
+      "accentColor": "#F0B840"
+    },
+    {
+      "type": "stat_reveal",
+      "in_seconds": 188,
+      "out_seconds": 195,
+      "text": "\u6c38\u9060",
+      "subtitle": "Eternal",
+      "accentColor": "#C8FF80",
+      "position": "bottom-right"
+    }
+  ],
+  "captions": [
+    {
+      "text": "In the oldest forests, time moves differently.",
+      "startMs": 5000,
+      "endMs": 10500
+    },
+    {
+      "text": "Ancient trees stand as silent witnesses to centuries.",
+      "startMs": 11000,
+      "endMs": 17500
+    },
+    {
+      "text": "A spirit stirs among the roots and fog.",
+      "startMs": 18000,
+      "endMs": 24000
+    },
+    {
+      "text": "Called by wind, drawn by the scent of cedar and rain.",
+      "startMs": 24500,
+      "endMs": 32500
+    },
+    {
+      "text": "The gate opens only to those who listen.",
+      "startMs": 38000,
+      "endMs": 44000
+    },
+    {
+      "text": "Moss-covered stones hold the memory of ten thousand seasons.",
+      "startMs": 44500,
+      "endMs": 52500
+    },
+    {
+      "text": "Light finds its way even into the deepest canopy.",
+      "startMs": 53000,
+      "endMs": 60000
+    },
+    {
+      "text": "Each beam a thread connecting sky to earth.",
+      "startMs": 60500,
+      "endMs": 67500
+    },
+    {
+      "text": "Rivers carry the forest's secrets to the sea.",
+      "startMs": 73000,
+      "endMs": 79500
+    },
+    {
+      "text": "The spirit follows the water, reading its ancient language.",
+      "startMs": 80000,
+      "endMs": 87500
+    },
+    {
+      "text": "The oldest tree remembers the first rain.",
+      "startMs": 88000,
+      "endMs": 94500
+    },
+    {
+      "text": "Its roots reach deeper than any question.",
+      "startMs": 95000,
+      "endMs": 102500
+    },
+    {
+      "text": "Under a moonless sky, the spirit finally dances.",
+      "startMs": 108000,
+      "endMs": 114500
+    },
+    {
+      "text": "Petals fall like forgotten words.",
+      "startMs": 115000,
+      "endMs": 122500
+    },
+    {
+      "text": "In the grove, fireflies write poetry in light.",
+      "startMs": 123000,
+      "endMs": 130000
+    },
+    {
+      "text": "The forest holds its breath.",
+      "startMs": 130500,
+      "endMs": 137500
+    },
+    {
+      "text": "As dawn approaches, the mist retreats.",
+      "startMs": 143000,
+      "endMs": 149500
+    },
+    {
+      "text": "Gold replaces silver. Warmth replaces wonder.",
+      "startMs": 150000,
+      "endMs": 157500
+    },
+    {
+      "text": "The golden hour \u2014 when the forest speaks plainly.",
+      "startMs": 158000,
+      "endMs": 165000
+    },
+    {
+      "text": "The spirit listens, grateful, unhurried.",
+      "startMs": 165500,
+      "endMs": 172500
+    },
+    {
+      "text": "The journey was never about the destination.",
+      "startMs": 173000,
+      "endMs": 179500
+    },
+    {
+      "text": "It was about learning to be still.",
+      "startMs": 180000,
+      "endMs": 187500
+    },
+    {
+      "text": "The eternal forest asks nothing of you.",
+      "startMs": 188000,
+      "endMs": 194500
+    },
+    {
+      "text": "Except that you remember it.",
+      "startMs": 195000,
+      "endMs": 202500
+    },
+    {
+      "text": "The forest remembers. The spirit endures.",
+      "startMs": 203000,
+      "endMs": 209500
+    }
+  ],
+  "audio": {
+    "narration": {
+      "src": "narration_mori.wav",
+      "volume": 1.0
+    }
+  }
+}

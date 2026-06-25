@@ -1,0 +1,495 @@
+{
+  "theme": "flat-motion-graphics",
+  "cuts": [
+    {
+      "id": "hook-title",
+      "source": "",
+      "type": "hero_title",
+      "in_seconds": 0,
+      "out_seconds": 5,
+      "text": "Water: The Crisis We Ignore",
+      "subtitle": "A global documentary on freshwater usage",
+      "backgroundColor": "#03045E"
+    },
+    {
+      "id": "stat-water-scarcity",
+      "source": "",
+      "type": "stat_card",
+      "in_seconds": 5,
+      "out_seconds": 11,
+      "stat": "2.2B",
+      "subtitle": "People lack access to safe drinking water",
+      "accentColor": "#00B4D8",
+      "backgroundColor": "#03045E"
+    },
+    {
+      "id": "section-scarcity",
+      "source": "",
+      "type": "hero_title",
+      "in_seconds": 11,
+      "out_seconds": 15,
+      "text": "Part 1: Freshwater Scarcity",
+      "subtitle": "Less than 3% of Earth's water is fresh",
+      "backgroundColor": "#023E8A"
+    },
+    {
+      "id": "stat-freshwater",
+      "source": "",
+      "type": "stat_card",
+      "in_seconds": 15,
+      "out_seconds": 21,
+      "stat": "0.5%",
+      "subtitle": "Of all water on Earth is accessible freshwater",
+      "accentColor": "#48CAE4",
+      "backgroundColor": "#023E8A"
+    },
+    {
+      "id": "chart-water-distribution",
+      "source": "",
+      "type": "pie_chart",
+      "in_seconds": 21,
+      "out_seconds": 31,
+      "title": "Global Water Distribution",
+      "chartData": [
+        { "label": "Saltwater", "value": 97.5 },
+        { "label": "Ice caps", "value": 1.75 },
+        { "label": "Groundwater", "value": 0.5 },
+        { "label": "Surface/Fresh", "value": 0.25 }
+      ],
+      "chartColors": ["#0077B6", "#90E0EF", "#00B4D8", "#48CAE4"],
+      "donut": true,
+      "centerLabel": "Surface",
+      "centerValue": "0.25%",
+      "showLegend": true,
+      "backgroundColor": "#023E8A"
+    },
+    {
+      "id": "text-scarcity-context",
+      "source": "",
+      "type": "text_card",
+      "in_seconds": 31,
+      "out_seconds": 38,
+      "text": "By 2025, half the world's population will face water stress — a crisis already underway in Africa, the Middle East, and South Asia.",
+      "color": "#CAF0F8",
+      "backgroundColor": "#03045E"
+    },
+    {
+      "id": "stat-water-stress",
+      "source": "",
+      "type": "stat_card",
+      "in_seconds": 38,
+      "out_seconds": 44,
+      "stat": "4B",
+      "subtitle": "People experience severe water scarcity at least one month per year",
+      "accentColor": "#ADE8F4",
+      "backgroundColor": "#03045E"
+    },
+    {
+      "id": "section-agriculture",
+      "source": "",
+      "type": "hero_title",
+      "in_seconds": 44,
+      "out_seconds": 49,
+      "text": "Part 2: Agriculture",
+      "subtitle": "The biggest consumer of freshwater on the planet",
+      "backgroundColor": "#1B4332"
+    },
+    {
+      "id": "stat-agriculture",
+      "source": "",
+      "type": "stat_card",
+      "in_seconds": 49,
+      "out_seconds": 56,
+      "stat": "70%",
+      "subtitle": "Of all freshwater withdrawals go to agriculture",
+      "accentColor": "#52B788",
+      "backgroundColor": "#1B4332"
+    },
+    {
+      "id": "chart-water-use-sectors",
+      "source": "",
+      "type": "bar_chart",
+      "in_seconds": 56,
+      "out_seconds": 67,
+      "title": "Global Freshwater Use by Sector",
+      "chartData": [
+        { "label": "Agriculture", "value": 70 },
+        { "label": "Industry", "value": 19 },
+        { "label": "Households", "value": 11 }
+      ],
+      "chartColors": ["#52B788", "#0077B6", "#F4A261"],
+      "showGrid": true,
+      "showValues": true,
+      "backgroundColor": "#1B4332"
+    },
+    {
+      "id": "text-agriculture-detail",
+      "source": "",
+      "type": "text_card",
+      "in_seconds": 67,
+      "out_seconds": 75,
+      "text": "Irrigated agriculture feeds 40% of the world's population but consumes water at unsustainable rates. Rice alone requires 3,000–5,000 litres per kilogram produced.",
+      "color": "#D8F3DC",
+      "backgroundColor": "#1B4332"
+    },
+    {
+      "id": "chart-food-water",
+      "source": "",
+      "type": "bar_chart",
+      "in_seconds": 75,
+      "out_seconds": 87,
+      "title": "Water Required to Produce 1kg of Food",
+      "chartData": [
+        { "label": "Beef", "value": 15400 },
+        { "label": "Rice", "value": 3500 },
+        { "label": "Wheat", "value": 1830 },
+        { "label": "Vegetables", "value": 322 }
+      ],
+      "chartColors": ["#E63946", "#52B788", "#F4A261", "#2DC653"],
+      "showGrid": true,
+      "showValues": true,
+      "backgroundColor": "#1B4332"
+    },
+    {
+      "id": "section-household",
+      "source": "",
+      "type": "hero_title",
+      "in_seconds": 87,
+      "out_seconds": 92,
+      "text": "Part 3: Household Waste",
+      "subtitle": "What happens inside our homes",
+      "backgroundColor": "#3D405B"
+    },
+    {
+      "id": "stat-household",
+      "source": "",
+      "type": "stat_card",
+      "in_seconds": 92,
+      "out_seconds": 99,
+      "stat": "140L",
+      "subtitle": "Average daily water use per person in developed countries",
+      "accentColor": "#E2C044",
+      "backgroundColor": "#3D405B"
+    },
+    {
+      "id": "chart-household-breakdown",
+      "source": "",
+      "type": "pie_chart",
+      "in_seconds": 99,
+      "out_seconds": 111,
+      "title": "Household Water Use Breakdown",
+      "chartData": [
+        { "label": "Toilet flushing", "value": 30 },
+        { "label": "Bathing/Shower", "value": 25 },
+        { "label": "Laundry", "value": 20 },
+        { "label": "Garden/Outside", "value": 15 },
+        { "label": "Kitchen/Drinking", "value": 10 }
+      ],
+      "chartColors": ["#0077B6", "#48CAE4", "#E2C044", "#52B788", "#F4A261"],
+      "donut": false,
+      "showLegend": true,
+      "backgroundColor": "#3D405B"
+    },
+    {
+      "id": "text-household-leaks",
+      "source": "",
+      "type": "text_card",
+      "in_seconds": 111,
+      "out_seconds": 119,
+      "text": "A single dripping tap wastes over 11,000 litres per year. In the US, household leaks waste nearly 1 trillion litres of water annually.",
+      "color": "#F2F2F2",
+      "backgroundColor": "#3D405B"
+    },
+    {
+      "id": "stat-leaks",
+      "source": "",
+      "type": "stat_card",
+      "in_seconds": 119,
+      "out_seconds": 126,
+      "stat": "1T L",
+      "subtitle": "Wasted annually from US household leaks alone",
+      "accentColor": "#E63946",
+      "backgroundColor": "#3D405B"
+    },
+    {
+      "id": "section-industry",
+      "source": "",
+      "type": "hero_title",
+      "in_seconds": 126,
+      "out_seconds": 131,
+      "text": "Part 4: Industrial Pollution",
+      "subtitle": "The invisible contamination of our water supply",
+      "backgroundColor": "#1A1A2E"
+    },
+    {
+      "id": "stat-industry-pollution",
+      "source": "",
+      "type": "stat_card",
+      "in_seconds": 131,
+      "out_seconds": 138,
+      "stat": "80%",
+      "subtitle": "Of industrial and municipal wastewater released untreated globally",
+      "accentColor": "#E63946",
+      "backgroundColor": "#1A1A2E"
+    },
+    {
+      "id": "chart-industry-sectors",
+      "source": "",
+      "type": "bar_chart",
+      "in_seconds": 138,
+      "out_seconds": 150,
+      "title": "Industries with Highest Water Pollution Impact",
+      "chartData": [
+        { "label": "Textiles", "value": 20 },
+        { "label": "Mining", "value": 18 },
+        { "label": "Paper/Pulp", "value": 15 },
+        { "label": "Food Proc.", "value": 14 },
+        { "label": "Chemicals", "value": 13 }
+      ],
+      "chartColors": ["#E63946", "#F4A261", "#E2C044", "#A8DADC", "#457B9D"],
+      "showGrid": true,
+      "showValues": true,
+      "backgroundColor": "#1A1A2E"
+    },
+    {
+      "id": "text-industry-context",
+      "source": "",
+      "type": "text_card",
+      "in_seconds": 150,
+      "out_seconds": 159,
+      "text": "Industrial contamination affects rivers, groundwater, and coastal ecosystems. Heavy metals, pesticides, and microplastics now appear in drinking water supplies worldwide.",
+      "color": "#CDD3D5",
+      "backgroundColor": "#1A1A2E"
+    },
+    {
+      "id": "stat-rivers-polluted",
+      "source": "",
+      "type": "stat_card",
+      "in_seconds": 159,
+      "out_seconds": 166,
+      "stat": "300M+",
+      "subtitle": "Tonnes of toxic waste dumped into water bodies each year",
+      "accentColor": "#E63946",
+      "backgroundColor": "#1A1A2E"
+    },
+    {
+      "id": "section-solutions",
+      "source": "",
+      "type": "hero_title",
+      "in_seconds": 166,
+      "out_seconds": 171,
+      "text": "Part 5: Conservation Solutions",
+      "subtitle": "The path forward starts now",
+      "backgroundColor": "#0D3349"
+    },
+    {
+      "id": "chart-solutions-impact",
+      "source": "",
+      "type": "bar_chart",
+      "in_seconds": 171,
+      "out_seconds": 183,
+      "title": "Water Savings Potential by Solution",
+      "chartData": [
+        { "label": "Drip Irrigation", "value": 50 },
+        { "label": "Water Recycling", "value": 40 },
+        { "label": "Smart Metering", "value": 25 },
+        { "label": "Diet Change", "value": 35 },
+        { "label": "Leak Repair", "value": 15 }
+      ],
+      "chartColors": ["#52B788", "#00B4D8", "#E2C044", "#A7C957", "#F4A261"],
+      "showGrid": true,
+      "showValues": true,
+      "backgroundColor": "#0D3349"
+    },
+    {
+      "id": "text-solutions-1",
+      "source": "",
+      "type": "text_card",
+      "in_seconds": 183,
+      "out_seconds": 191,
+      "text": "Drip irrigation can reduce agricultural water use by up to 50%. Water recycling and reuse technologies are already deployed at scale in Singapore, Israel, and California.",
+      "color": "#CAF0F8",
+      "backgroundColor": "#0D3349"
+    },
+    {
+      "id": "stat-drip-irrigation",
+      "source": "",
+      "type": "stat_card",
+      "in_seconds": 191,
+      "out_seconds": 198,
+      "stat": "50%",
+      "subtitle": "Water saved through drip irrigation vs. flood irrigation",
+      "accentColor": "#52B788",
+      "backgroundColor": "#0D3349"
+    },
+    {
+      "id": "text-solutions-2",
+      "source": "",
+      "type": "text_card",
+      "in_seconds": 198,
+      "out_seconds": 207,
+      "text": "At the household level, low-flow fixtures, rainwater harvesting, and behavioural changes — shorter showers, full laundry loads — can cut usage by 30% with zero lifestyle sacrifice.",
+      "color": "#CAF0F8",
+      "backgroundColor": "#0D3349"
+    },
+    {
+      "id": "chart-global-progress",
+      "source": "",
+      "type": "bar_chart",
+      "in_seconds": 207,
+      "out_seconds": 220,
+      "title": "Countries Leading Water Efficiency (Score/100)",
+      "chartData": [
+        { "label": "Israel", "value": 91 },
+        { "label": "Singapore", "value": 87 },
+        { "label": "Denmark", "value": 83 },
+        { "label": "Japan", "value": 79 },
+        { "label": "Australia", "value": 74 }
+      ],
+      "chartColors": ["#00B4D8", "#52B788", "#E2C044", "#F4A261", "#A7C957"],
+      "showGrid": true,
+      "showValues": true,
+      "backgroundColor": "#0D3349"
+    },
+    {
+      "id": "section-call-to-action",
+      "source": "",
+      "type": "hero_title",
+      "in_seconds": 220,
+      "out_seconds": 226,
+      "text": "The Urgency Is Real",
+      "subtitle": "Every drop saved is a future secured",
+      "backgroundColor": "#03045E"
+    },
+    {
+      "id": "stat-sdg6",
+      "source": "",
+      "type": "stat_card",
+      "in_seconds": 226,
+      "out_seconds": 233,
+      "stat": "2030",
+      "subtitle": "UN SDG 6 target: clean water and sanitation for all",
+      "accentColor": "#00B4D8",
+      "backgroundColor": "#03045E"
+    },
+    {
+      "id": "text-closing",
+      "source": "",
+      "type": "text_card",
+      "in_seconds": 233,
+      "out_seconds": 243,
+      "text": "Water is not an infinite resource. Agriculture, industry, and households must each play a role. The technology exists. The solutions are proven. What's missing is urgency.",
+      "color": "#CAF0F8",
+      "backgroundColor": "#03045E"
+    },
+    {
+      "id": "final-stat",
+      "source": "",
+      "type": "stat_card",
+      "in_seconds": 243,
+      "out_seconds": 250,
+      "stat": "Today",
+      "subtitle": "Is the only day that matters for water conservation",
+      "accentColor": "#48CAE4",
+      "backgroundColor": "#03045E"
+    },
+    {
+      "id": "end-card",
+      "source": "",
+      "type": "hero_title",
+      "in_seconds": 250,
+      "out_seconds": 257,
+      "text": "Act Now. Save Water.",
+      "subtitle": "Share this video · Reduce your footprint · Demand better policy",
+      "backgroundColor": "#03045E"
+    }
+  ],
+  "overlays": [
+    {
+      "type": "section_title",
+      "in_seconds": 11,
+      "out_seconds": 14,
+      "text": "Freshwater Scarcity",
+      "subtitle": "Less than 3% of Earth's water is fresh",
+      "accentColor": "#48CAE4"
+    },
+    {
+      "type": "stat_reveal",
+      "in_seconds": 21,
+      "out_seconds": 25,
+      "text": "97.5%",
+      "subtitle": "Saltwater — unusable for drinking or farming",
+      "accentColor": "#0077B6",
+      "position": "bottom-right"
+    },
+    {
+      "type": "section_title",
+      "in_seconds": 44,
+      "out_seconds": 48,
+      "text": "Agriculture",
+      "subtitle": "70% of all freshwater use",
+      "accentColor": "#52B788"
+    },
+    {
+      "type": "stat_reveal",
+      "in_seconds": 56,
+      "out_seconds": 62,
+      "text": "70%",
+      "subtitle": "Agriculture's share of global water use",
+      "accentColor": "#52B788",
+      "position": "bottom-right"
+    },
+    {
+      "type": "section_title",
+      "in_seconds": 87,
+      "out_seconds": 91,
+      "text": "Household Waste",
+      "subtitle": "Small actions, massive collective impact",
+      "accentColor": "#E2C044"
+    },
+    {
+      "type": "section_title",
+      "in_seconds": 126,
+      "out_seconds": 130,
+      "text": "Industrial Pollution",
+      "subtitle": "80% of wastewater discharged untreated",
+      "accentColor": "#E63946"
+    },
+    {
+      "type": "section_title",
+      "in_seconds": 166,
+      "out_seconds": 170,
+      "text": "Conservation Solutions",
+      "subtitle": "Proven technology. Global scale needed.",
+      "accentColor": "#52B788"
+    },
+    {
+      "type": "stat_reveal",
+      "in_seconds": 220,
+      "out_seconds": 225,
+      "text": "NOW",
+      "subtitle": "Action cannot wait",
+      "accentColor": "#E63946",
+      "position": "bottom-right"
+    }
+  ],
+  "captions": [
+    { "text": "Our planet is running out of accessible freshwater.", "startMs": 0, "endMs": 4500 },
+    { "text": "2.2 billion people lack access to safe drinking water today.", "startMs": 5000, "endMs": 10500 },
+    { "text": "Less than three percent of Earth's water is fresh...", "startMs": 11000, "endMs": 14500 },
+    { "text": "...and only a fraction of that is accessible to us.", "startMs": 15000, "endMs": 20500 },
+    { "text": "Agriculture accounts for seventy percent of all freshwater withdrawals.", "startMs": 49000, "endMs": 55500 },
+    { "text": "Producing just one kilogram of beef requires over fifteen thousand litres of water.", "startMs": 75000, "endMs": 86500 },
+    { "text": "In developed countries, the average person uses 140 litres per day at home.", "startMs": 92000, "endMs": 98500 },
+    { "text": "Thirty percent of household water is flushed down the toilet.", "startMs": 99000, "endMs": 110500 },
+    { "text": "Eighty percent of industrial wastewater is discharged untreated worldwide.", "startMs": 131000, "endMs": 137500 },
+    { "text": "Heavy metals and microplastics now contaminate drinking water on every continent.", "startMs": 150000, "endMs": 158500 },
+    { "text": "Drip irrigation can cut agricultural water use by fifty percent.", "startMs": 171000, "endMs": 182500 },
+    { "text": "Israel and Singapore already recycle over eighty percent of their wastewater.", "startMs": 183000, "endMs": 190500 },
+    { "text": "Simple household changes can reduce your personal usage by thirty percent.", "startMs": 198000, "endMs": 206500 },
+    { "text": "The UN targets clean water for all by 2030. We are behind schedule.", "startMs": 226000, "endMs": 232500 },
+    { "text": "The solutions exist. The urgency is now.", "startMs": 233000, "endMs": 242500 },
+    { "text": "Act now. Save water.", "startMs": 250000, "endMs": 256500 }
+  ],
+  "audio": {}
+}
